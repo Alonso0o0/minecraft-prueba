@@ -1,2 +1,2 @@
-<h1 align=center>MINECRAFT</h1>
- <h2>Juego de minecraft hecho por: *Alonso* con el motor grafico panda3d en python</h2>
+#MINECRAFT
+##Juego de minecraft hecho por Alonso 10, en python, haciendo uso de la libreria panda3d
